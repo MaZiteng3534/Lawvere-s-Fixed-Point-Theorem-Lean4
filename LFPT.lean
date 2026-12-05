@@ -3,7 +3,7 @@ import Mathlib.CategoryTheory.Limits.Shapes.Terminal
 namespace CategoryTheory
 namespace Lawvere
 open Limits
-universe u v
+universe v u
 variable {C : Type u} [Category.{v} C]
 noncomputable section
 variable [HasBinaryProducts C] [HasTerminal C]
