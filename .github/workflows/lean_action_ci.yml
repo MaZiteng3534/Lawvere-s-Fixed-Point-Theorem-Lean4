@@ -18,6 +18,12 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: leanprover/lean-action@v1
+
+      - name: Add Swap space
+        uses: pierotofy/set-swap-space@master
+        with:
+          swap-size-gb: 12
+
       - uses: leanprover-community/docgen-action@v1
         env:
-         LEAN_NUM_THREADS: "4"
+          LEAN_NUM_THREADS: "1"
