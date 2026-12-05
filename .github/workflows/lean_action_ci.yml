@@ -16,14 +16,19 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v7
-      - uses: leanprover/lean-action@v1
+      - name: Free Disk Space
+        uses: jlumbroso/free-disk-space@main
 
       - name: Add Swap space
         uses: pierotofy/set-swap-space@master
         with:
-          swap-size-gb: 12
+          swap-size-gb: 16
 
+      - name: Allow memory overcommit
+        run: sudo sysctl -w vm.overcommit_memory=1
+
+      - uses: actions/checkout@v7
+      - uses: leanprover/lean-action@v1
       - uses: leanprover-community/docgen-action@v1
         env:
           LEAN_NUM_THREADS: "1"
