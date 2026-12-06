@@ -5,7 +5,6 @@ A formalization of **Lawvere's Fixed Point Theorem** in **Lean 4** using **Mathl
 ## Project Structure
 
 - `LFPT.lean`: Core Lean 4 formalization, including the definitions of `diag` and `graph`, and the proof of `lawvere_fixed_point`.
-- `LFPT.md`: Accompanying notes and documentation.
 - `lakefile.toml` / `lake-manifest.json` / `lean-toolchain`: Lean 4 and Lake configuration and dependency files.
 
 ## Theorem Overview
