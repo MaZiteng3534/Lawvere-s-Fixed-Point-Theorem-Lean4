@@ -1,9 +1,8 @@
-import Mathlib.CategoryTheory.Limits.Shapes.BinaryProducts.ProdComparison
-import Mathlib.CategoryTheory.Limits.Shapes.Terminal
+import Mathlib
 namespace CategoryTheory
 namespace Lawvere
 open Limits
-universe v u
+universe u v
 variable {C : Type u} [Category.{v} C]
 noncomputable section
 variable [HasBinaryProducts C] [HasTerminal C]
