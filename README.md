@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/banner.png" width="100%" alt="LFPT — Lawvere's Fixed Point Theorem formalized in Lean 4">
+  <img src="./assets/readme/banner-en.png" width="100%" alt="LFPT — Lawvere's Fixed Point Theorem formalized in Lean 4">
 </p>
 
 <div align="center">
@@ -37,7 +37,7 @@ The section context requires `[Category.{v} C]`, `[HasBinaryProducts C]`, and `[
 
 ## 3. Proof Path
 
-![The LFPT proof in five steps, from the diagonal construction to the fixed point](./assets/readme/flow.png)
+![The LFPT proof in five steps, from the diagonal construction to the fixed point](./assets/readme/flow-en.png)
 
 | Step | Action in Lean | Result |
 |---|---|---|
@@ -111,8 +111,8 @@ import LFPT
 | [lake-manifest.json](./lake-manifest.json) | Pins Mathlib and its transitive dependencies to exact Git revisions for reproducible dependency resolution |
 | [lean-toolchain](./lean-toolchain) | Pins Lean to `leanprover/lean4:v4.36.0` |
 | [README.md](./README.md) | Project overview, theorem statement, build instructions, and proof outline |
-| [banner.png](./assets/readme/banner.png) | 1200 × 600 project banner |
-| [flow.png](./assets/readme/flow.png) | 1200 × 1148 proof diagram |
+| [banner-en.png](./assets/readme/banner-en.png) | 1200 × 600 project banner |
+| [flow-en.png](./assets/readme/flow-en.png) | 1200 × 1148 proof diagram |
 | [lean_action_ci.yml](./.github/workflows/lean_action_ci.yml) | Runs `lean-action` and `docgen-action` on push, pull request, or manual dispatch |
 | [update.yml](./.github/workflows/update.yml) | Manually triggered Mathlib dependency-update workflow |
 | [create-release.yml](./.github/workflows/create-release.yml) | Runs the release-tag action when `lean-toolchain` changes on `main` or `master` |
@@ -125,8 +125,8 @@ LFPT/
 ├── lean-toolchain
 ├── README.md
 ├── assets/readme/
-│   ├── banner.png
-│   └── flow.png
+│   ├── banner-en.png
+│   └── flow-en.png
 └── .github/workflows/
     ├── create-release.yml
     ├── lean_action_ci.yml
